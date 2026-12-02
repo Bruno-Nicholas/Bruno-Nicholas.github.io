@@ -43,7 +43,7 @@ A ideia é simples: **gastar menos, chegar mais rápido e conhecer gente nova no
 2. 🔓 Se o Android pedir, permita a instalação de apps desta origem (só na primeira vez).
 3. 📧 Abra o app e entre com seu e-mail institucional da UnB.
 
-> 🏷️ Versão atual: **v1.0.0** · todas as versões em [Releases](https://github.com/Bruno-Nicholas/Bruno-Nicholas.github.io/releases/latest).
+> 🏷️ Versão atual: **v1.0.2** · todas as versões em [Releases](https://github.com/Bruno-Nicholas/Bruno-Nicholas.github.io/releases/latest).
 
 ---
 
