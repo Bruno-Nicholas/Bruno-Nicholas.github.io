@@ -7,7 +7,6 @@
 [![Baixar o app](https://img.shields.io/badge/Baixar_o_app-APK_Android-008040?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Bruno-Nicholas/Bruno-Nicholas.github.io/releases/latest/download/toaqui.apk)
 [![Ver o site](https://img.shields.io/badge/Ver_o_site-bruno--nicholas.github.io-003366?style=for-the-badge)](https://bruno-nicholas.github.io/)
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-v1.0.0-008040?style=flat-square)](https://github.com/Bruno-Nicholas/Bruno-Nicholas.github.io/releases/latest)
 ![Status](https://img.shields.io/badge/status-em_desenvolvimento-F59E0B?style=flat-square)
 ![Android](https://img.shields.io/badge/plataforma-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?style=flat-square&logo=flutter&logoColor=white)
