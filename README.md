@@ -5,15 +5,15 @@
 ### Carona entre estudantes na UnB, de carro e a pé 🚗🚶
 
 [![Baixar o app](https://img.shields.io/badge/Baixar_o_app-APK_Android-008040?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Bruno-Nicholas/Bruno-Nicholas.github.io/releases/latest/download/toaqui.apk)
-[![Testar online](https://img.shields.io/badge/Testar_online-simulador_no_navegador-0B5C6B?style=for-the-badge&logo=netlify&logoColor=white)](https://to-aqui-unb.netlify.app/)
+[![Testar online](https://img.shields.io/badge/Testar_online-simulador_web-0B5C6B?style=for-the-badge)](https://to-aqui-unb.netlify.app/)
 [![Ver o site](https://img.shields.io/badge/Ver_o_site-bruno--nicholas.github.io-003366?style=for-the-badge)](https://bruno-nicholas.github.io/)
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-v1.0.2-008040?style=flat-square)
-![Status](https://img.shields.io/badge/status-etapas_conclu%C3%ADdas-008040?style=flat-square)
+![Versão](https://img.shields.io/badge/versao-v1.0.2-008040?style=flat-square)
+![Status](https://img.shields.io/badge/status-etapas_concluidas-008040?style=flat-square)
 ![Android](https://img.shields.io/badge/plataforma-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-back--end-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![OpenStreetMap](https://img.shields.io/badge/mapa-OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/mapa-OpenStreetMap-7EBC6F?style=flat-square)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-no_ar-008040?style=flat-square&logo=github&logoColor=white)
 ![UnB](https://img.shields.io/badge/Universidade_de_Brasília-2026-003366?style=flat-square)
 
