@@ -1,6 +1,11 @@
 <div align="center">
 
-# 📍 Tô aqui UnB
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/logo-horizontal-claro.svg">
+  <img src="img/logo-horizontal.svg" width="260" alt="Logo do Tô Aqui UnB">
+</picture>
+
+# Tô aqui UnB
 
 ### Carona entre estudantes na UnB, de carro e a pé 🚗🚶
 
@@ -92,7 +97,7 @@ O simulador reproduz o aplicativo e funciona no navegador do celular ou do compu
 
 <table>
   <tr>
-    <td align="center"><img src="img/lista-de-caronas.jpg" width="190" alt="Lista de caronas"><br><sub><b>Lista de caronas</b></sub></td>
+    <td align="center"><img src="img/lista-de-caronas.jpeg" width="190" alt="Lista de caronas"><br><sub><b>Lista de caronas</b></sub></td>
     <td align="center"><img src="img/oferecer-carona.jpg" width="190" alt="Oferecer carona"><br><sub><b>Oferecer carona</b></sub></td>
     <td align="center"><img src="img/avisos.jpg" width="190" alt="Central de avisos"><br><sub><b>Central de avisos</b></sub></td>
     <td align="center"><img src="img/minha-semana.jpg" width="190" alt="Minha semana"><br><sub><b>Minha semana</b></sub></td>
