@@ -237,19 +237,6 @@
 
 <hr>
 
-<h2>🧭 Como funciona</h2>
-
-<pre>
-flowchart LR
-    A[📧 Entra com o e-mail da UnB] --> B[👤 Completa o perfil]
-    B --> C[📍 Escolhe a região onde mora]
-    C --> D[🔔 Recebe avisos de caronas]
-    D --> E[🚗 Combina a carona]
-    C --> F[🚶 Ou entra numa caminhada em grupo]
-</pre>
-
-<hr>
-
 <h2>🛠️ Andamento do projeto</h2>
 
 <table>
@@ -407,8 +394,6 @@ flowchart LR
   <li>🌐 <strong>Netlify</strong> para o simulador online</li>
 </ul>
 
-<!-- AGREGADO: detalhes técnicos e arquitetura -->
-
 <h3>🏗️ Arquitetura e organização do código</h3>
 
 <p>
@@ -491,37 +476,6 @@ flowchart LR
 └── img/         # capturas de tela e QR codes do aplicativo
 </pre>
 
-<details>
-  <summary><strong>✏️ Como alterar um texto da página</strong></summary>
-
-  <br>
-
-  <ol>
-    <li>Abra o arquivo <code>index.html</code> neste repositório.</li>
-    <li>Clique no ícone de lápis (<strong>Edit this file</strong>).</li>
-    <li>Altere o texto e clique em <strong>Commit changes</strong>.</li>
-    <li>Em 1 a 3 minutos o site é atualizado.</li>
-  </ol>
-</details>
-
-<!-- AGREGADO: fluxo de desenvolvimento -->
-
-<h3>🔧 Executando o projeto localmente</h3>
-
-<p>Para executar o aplicativo em ambiente de desenvolvimento, é necessário ter Flutter e Dart instalados, além da configuração de acesso ao Supabase.</p>
-
-<pre><code>git clone &lt;URL_DO_REPOSITORIO&gt;
-cd &lt;PASTA_DO_PROJETO&gt;
-flutter pub get
-flutter test
-flutter analyze
-flutter run</code></pre>
-
-<p>
-  Configure as credenciais de ambiente de acordo com o modelo disponibilizado no projeto.
-  Não inclua chaves privadas, secrets ou credenciais de serviço no Git.
-</p>
-
 <h3>🗃️ Migrações do banco</h3>
 
 <p>
@@ -565,11 +519,5 @@ flutter run</code></pre>
 <div align="center">
 
 <sub>Projeto Integrador de Fundamentos · Universidade de Brasília · 2026</sub>
-
-<br><br>
-
-<h3>Tô aqui UnB</h3>
-
-<p>Mobilidade universitária mais prática, acessível e segura.</p>
 
 </div>
