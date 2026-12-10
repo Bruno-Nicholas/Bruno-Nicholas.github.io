@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <picture>
@@ -118,75 +119,71 @@
 <h2>🚀 Funcionalidades</h2>
 
 <table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Recurso</th>
-      <th>O que faz</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>🔐</td>
-      <td><strong>Login sem senha</strong></td>
-      <td>Matrícula ou e-mail <code>@aluno.unb.br</code>, código enviado por e-mail e sessão de 7 dias. Sem coleta de CPF</td>
-    </tr>
-    <tr>
-      <td>🚗</td>
-      <td><strong>Caronas por região</strong></td>
-      <td>Filtro por região e por tipo de motorista; "Quero ir" até as vagas acabarem</td>
-    </tr>
-    <tr>
-      <td>💬</td>
-      <td><strong>Mural e respostas rápidas</strong></td>
-      <td>O motorista é o líder do grupo, escreve recados e remove quem precisar; os demais respondem com botões como "Tô indo" e "Vou atrasar 5 min"</td>
-    </tr>
-    <tr>
-      <td>🔔</td>
-      <td><strong>Avisos no sininho</strong></td>
-      <td>Alertas de caronas na região, pedidos de carona e botão "Tô aqui!" para o motorista. Dá para pausar os avisos até uma data</td>
-    </tr>
-    <tr>
-      <td>📅</td>
-      <td><strong>Minha semana</strong></td>
-      <td>O estudante marca seus turnos de aula e só ele vê os horários</td>
-    </tr>
-    <tr>
-      <td>💜</td>
-      <td><strong>Grupos de afinidade</strong></td>
-      <td>Identificação do motorista e caronas exclusivas, como só para mulheres. Nome e identificação só mudam a cada 60 dias</td>
-    </tr>
-    <tr>
-      <td>✅</td>
-      <td><strong>Motoristas verificados</strong></td>
-      <td>Só quem tem a CNH aprovada pode oferecer caronas; a foto é apagada após a análise</td>
-    </tr>
-    <tr>
-      <td>🚶</td>
-      <td><strong>Caminhadas em grupo a pé</strong></td>
-      <td>Saídas fixas de segunda a sexta e caminhadas avulsas (saída em 5, 10 ou 15 min), com sala ao vivo, contagem regressiva e mínimo de 2 pessoas</td>
-    </tr>
-    <tr>
-      <td>🗺️</td>
-      <td><strong>Mapa e rotas seguras</strong></td>
-      <td>Mapa do campus com 10 pontos de encontro e 45 rotas a pé, com tempo, distância em metros e iluminação</td>
-    </tr>
-    <tr>
-      <td>📍</td>
-      <td><strong>"Tô aqui" e "Perto de você"</strong></td>
-      <td>O celular confirma que você chegou ao ponto (a até cerca de 150 m) e destaca as saídas próximas; a localização não é gravada</td>
-    </tr>
-    <tr>
-      <td>🚩</td>
-      <td><strong>Denúncias e moderação</strong></td>
-      <td>Três moderadores analisam cada caso e aplicam cartão amarelo, sem punição automática</td>
-    </tr>
-    <tr>
-      <td>🌙</td>
-      <td><strong>Modo claro e escuro</strong></td>
-      <td>Aparência clara, escura ou igual à do celular</td>
-    </tr>
-  </tbody>
+  <tr>
+    <th></th>
+    <th>Recurso</th>
+    <th>O que faz</th>
+  </tr>
+  <tr>
+    <td>🔐</td>
+    <td><strong>Login sem senha</strong></td>
+    <td>Matrícula ou e-mail <code>@aluno.unb.br</code>, código enviado por e-mail e sessão de 7 dias. Sem coleta de CPF</td>
+  </tr>
+  <tr>
+    <td>🚗</td>
+    <td><strong>Caronas por região</strong></td>
+    <td>Filtro por região e por tipo de motorista; "Quero ir" até as vagas acabarem</td>
+  </tr>
+  <tr>
+    <td>💬</td>
+    <td><strong>Mural e respostas rápidas</strong></td>
+    <td>O motorista é o líder do grupo, escreve recados e remove quem precisar; os demais respondem com botões como "Tô indo" e "Vou atrasar 5 min"</td>
+  </tr>
+  <tr>
+    <td>🔔</td>
+    <td><strong>Avisos no sininho</strong></td>
+    <td>Alertas de caronas na região, pedidos de carona e botão "Tô aqui!" para o motorista. Dá para pausar os avisos até uma data</td>
+  </tr>
+  <tr>
+    <td>📅</td>
+    <td><strong>Minha semana</strong></td>
+    <td>O estudante marca seus turnos de aula e só ele vê os horários</td>
+  </tr>
+  <tr>
+    <td>💜</td>
+    <td><strong>Grupos de afinidade</strong></td>
+    <td>Identificação do motorista e caronas exclusivas, como só para mulheres. Nome e identificação só mudam a cada 60 dias</td>
+  </tr>
+  <tr>
+    <td>✅</td>
+    <td><strong>Motoristas verificados</strong></td>
+    <td>Só quem tem a CNH aprovada pode oferecer caronas; a foto é apagada após a análise</td>
+  </tr>
+  <tr>
+    <td>🚶</td>
+    <td><strong>Caminhadas em grupo a pé</strong></td>
+    <td>Saídas fixas de segunda a sexta e caminhadas avulsas (saída em 5, 10 ou 15 min), com sala ao vivo, contagem regressiva e mínimo de 2 pessoas</td>
+  </tr>
+  <tr>
+    <td>🗺️</td>
+    <td><strong>Mapa e rotas seguras</strong></td>
+    <td>Mapa do campus com 10 pontos de encontro e 45 rotas a pé, com tempo, distância em metros e iluminação</td>
+  </tr>
+  <tr>
+    <td>📍</td>
+    <td><strong>"Tô aqui" e "Perto de você"</strong></td>
+    <td>O celular confirma que você chegou ao ponto (a até cerca de 150 m) e destaca as saídas próximas; a localização não é gravada</td>
+  </tr>
+  <tr>
+    <td>🚩</td>
+    <td><strong>Denúncias e moderação</strong></td>
+    <td>Três moderadores analisam cada caso e aplicam cartão amarelo, sem punição automática</td>
+  </tr>
+  <tr>
+    <td>🌙</td>
+    <td><strong>Modo claro e escuro</strong></td>
+    <td>Aparência clara, escura ou igual à do celular</td>
+  </tr>
 </table>
 
 <hr>
@@ -240,35 +237,31 @@
 <h2>🛠️ Andamento do projeto</h2>
 
 <table>
-  <thead>
-    <tr>
-      <th>Etapa</th>
-      <th>Foco</th>
-      <th>Situação</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">1</td>
-      <td>Identificação e verificação</td>
-      <td>✅ Concluída</td>
-    </tr>
-    <tr>
-      <td align="center">2</td>
-      <td>Banco de dados e conexões</td>
-      <td>✅ Concluída</td>
-    </tr>
-    <tr>
-      <td align="center">3</td>
-      <td>Segurança e denúncia</td>
-      <td>✅ Concluída</td>
-    </tr>
-    <tr>
-      <td align="center">4</td>
-      <td>Mapeamento e rotas</td>
-      <td>✅ Concluída</td>
-    </tr>
-  </tbody>
+  <tr>
+    <th>Etapa</th>
+    <th>Foco</th>
+    <th>Situação</th>
+  </tr>
+  <tr>
+    <td align="center">1</td>
+    <td>Identificação e verificação</td>
+    <td>✅ Concluída</td>
+  </tr>
+  <tr>
+    <td align="center">2</td>
+    <td>Banco de dados e conexões</td>
+    <td>✅ Concluída</td>
+  </tr>
+  <tr>
+    <td align="center">3</td>
+    <td>Segurança e denúncia</td>
+    <td>✅ Concluída</td>
+  </tr>
+  <tr>
+    <td align="center">4</td>
+    <td>Mapeamento e rotas</td>
+    <td>✅ Concluída</td>
+  </tr>
 </table>
 
 <blockquote>
@@ -286,30 +279,26 @@
 </p>
 
 <table>
-  <thead>
-    <tr>
-      <th>Tipo</th>
-      <th>Pontos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>🅿️ Estacionamento</td>
-      <td>P01 Entrada Principal FT</td>
-    </tr>
-    <tr>
-      <td>🚪 Saídas de prédio</td>
-      <td>P02 Saída Principal FT · P03 Acesso ICC Norte · P04 Acesso ICC Sul · P05 Acesso BSAN · P06 Acesso BSAS</td>
-    </tr>
-    <tr>
-      <td>🚌 Paradas de ônibus</td>
-      <td>P07 e P08 Parada L2 Norte (sentidos Asa Norte e Rodoviária)</td>
-    </tr>
-    <tr>
-      <td>🏛️ Portarias</td>
-      <td>P09 Entrada Principal CO (Centro Olímpico) · P10 Entrada Principal BCE (Biblioteca Central)</td>
-    </tr>
-  </tbody>
+  <tr>
+    <th>Tipo</th>
+    <th>Pontos</th>
+  </tr>
+  <tr>
+    <td>🅿️ Estacionamento</td>
+    <td>P01 Entrada Principal FT</td>
+  </tr>
+  <tr>
+    <td>🚪 Saídas de prédio</td>
+    <td>P02 Saída Principal FT · P03 Acesso ICC Norte · P04 Acesso ICC Sul · P05 Acesso BSAN · P06 Acesso BSAS</td>
+  </tr>
+  <tr>
+    <td>🚌 Paradas de ônibus</td>
+    <td>P07 e P08 Parada L2 Norte (sentidos Asa Norte e Rodoviária)</td>
+  </tr>
+  <tr>
+    <td>🏛️ Portarias</td>
+    <td>P09 Entrada Principal CO (Centro Olímpico) · P10 Entrada Principal BCE (Biblioteca Central)</td>
+  </tr>
 </table>
 
 <ul>
@@ -317,69 +306,61 @@
   <li>💡 <strong>16</strong> rotas totalmente iluminadas, <strong>28</strong> iluminadas em parte e <strong>1</strong> sem iluminação (R28, 210 m).</li>
 </ul>
 
-<details>
-  <summary><strong>📏 Ver as 45 rotas, com a distância em metros</strong></summary>
+<h3>📏 Todas as 45 rotas</h3>
 
-  <br>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Rota</th>
-        <th>Origem → destino</th>
-        <th>Distância</th>
-        <th>Iluminação</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>R01</td><td>Acesso ICC Norte → Saída Principal FT</td><td align="right">217 m</td><td>💡 Sim</td></tr>
-      <tr><td>R02</td><td>Entrada Principal FT → Parada L2 Norte (Asa Norte)</td><td align="right">482 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R03</td><td>Entrada Principal FT → Parada L2 Norte (Rodoviária)</td><td align="right">684 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R04</td><td>Parada L2 Norte (Asa Norte) → Acesso ICC Norte</td><td align="right">806 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R05</td><td>Parada L2 Norte (Rodoviária) → Acesso ICC Norte</td><td align="right">1008 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R06</td><td>Acesso ICC Sul → Saída Principal FT</td><td align="right">463 m</td><td>💡 Sim</td></tr>
-      <tr><td>R07</td><td>Acesso ICC Sul → Parada L2 Norte (Asa Norte)</td><td align="right">1040 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R08</td><td>Acesso BSAS → Acesso ICC Sul</td><td align="right">371 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R09</td><td>Acesso BSAN → Acesso ICC Norte</td><td align="right">653 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R10</td><td>Entrada Principal FT → Saída Principal FT</td><td align="right">108 m</td><td>💡 Sim</td></tr>
-      <tr><td>R11</td><td>Entrada Principal FT → Acesso ICC Norte</td><td align="right">325 m</td><td>💡 Sim</td></tr>
-      <tr><td>R12</td><td>Entrada Principal FT → Acesso ICC Sul</td><td align="right">571 m</td><td>💡 Sim</td></tr>
-      <tr><td>R13</td><td>Entrada Principal FT → Acesso BSAN</td><td align="right">978 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R14</td><td>Entrada Principal FT → Acesso BSAS</td><td align="right">945 m</td><td>💡 Sim</td></tr>
-      <tr><td>R15</td><td>Saída Principal FT → Acesso BSAN</td><td align="right">870 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R16</td><td>Saída Principal FT → Acesso BSAS</td><td align="right">836 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R17</td><td>Saída Principal FT → Parada L2 Norte (Asa Norte)</td><td align="right">589 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R18</td><td>Saída Principal FT → Parada L2 Norte (Rodoviária)</td><td align="right">791 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R19</td><td>Acesso ICC Norte → Acesso ICC Sul</td><td align="right">314 m</td><td>💡 Sim</td></tr>
-      <tr><td>R20</td><td>Acesso ICC Norte → Acesso BSAS</td><td align="right">634 m</td><td>💡 Sim</td></tr>
-      <tr><td>R21</td><td>Acesso ICC Sul → Acesso BSAN</td><td align="right">932 m</td><td>💡 Sim</td></tr>
-      <tr><td>R22</td><td>Acesso ICC Sul → Parada L2 Norte (Rodoviária)</td><td align="right">1255 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R23</td><td>Acesso BSAN → Acesso BSAS</td><td align="right">1270 m</td><td>💡 Sim</td></tr>
-      <tr><td>R24</td><td>Acesso BSAN → Parada L2 Norte (Asa Norte)</td><td align="right">1459 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R25</td><td>Acesso BSAN → Parada L2 Norte (Rodoviária)</td><td align="right">1661 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R26</td><td>Acesso BSAS → Parada L2 Norte (Asa Norte)</td><td align="right">1410 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R27</td><td>Acesso BSAS → Parada L2 Norte (Rodoviária)</td><td align="right">1628 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R28</td><td>Parada L2 Norte (Asa Norte) → Parada L2 Norte (Rodoviária)</td><td align="right">210 m</td><td>🌑 Não</td></tr>
-      <tr><td>R29</td><td>Entrada Principal CO → Acesso ICC Sul</td><td align="right">1397 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R30</td><td>Entrada Principal BCE → Acesso ICC Norte</td><td align="right">342 m</td><td>💡 Sim</td></tr>
-      <tr><td>R31</td><td>Entrada Principal CO → Entrada Principal FT</td><td align="right">1967 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R32</td><td>Entrada Principal CO → Saída Principal FT</td><td align="right">1859 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R33</td><td>Entrada Principal CO → Acesso ICC Norte</td><td align="right">1667 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R34</td><td>Entrada Principal CO → Acesso BSAN</td><td align="right">2282 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R35</td><td>Entrada Principal CO → Acesso BSAS</td><td align="right">1250 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R36</td><td>Entrada Principal CO → Parada L2 Norte (Asa Norte)</td><td align="right">2442 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R37</td><td>Entrada Principal CO → Parada L2 Norte (Rodoviária)</td><td align="right">2652 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R38</td><td>Entrada Principal CO → Entrada Principal BCE</td><td align="right">1249 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R39</td><td>Entrada Principal BCE → Entrada Principal FT</td><td align="right">666 m</td><td>💡 Sim</td></tr>
-      <tr><td>R40</td><td>Entrada Principal BCE → Saída Principal FT</td><td align="right">558 m</td><td>💡 Sim</td></tr>
-      <tr><td>R41</td><td>Entrada Principal BCE → Acesso ICC Sul</td><td align="right">591 m</td><td>💡 Sim</td></tr>
-      <tr><td>R42</td><td>Entrada Principal BCE → Acesso BSAN</td><td align="right">963 m</td><td>💡 Sim</td></tr>
-      <tr><td>R43</td><td>Entrada Principal BCE → Acesso BSAS</td><td align="right">931 m</td><td>💡 Sim</td></tr>
-      <tr><td>R44</td><td>Entrada Principal BCE → Parada L2 Norte (Asa Norte)</td><td align="right">1148 m</td><td>🌗 Em parte</td></tr>
-      <tr><td>R45</td><td>Entrada Principal BCE → Parada L2 Norte (Rodoviária)</td><td align="right">1349 m</td><td>🌗 Em parte</td></tr>
-    </tbody>
-  </table>
-</details>
+<table>
+  <tr>
+    <th>Rota</th>
+    <th>Origem → destino</th>
+    <th>Distância</th>
+    <th>Iluminação</th>
+  </tr>
+  <tr><td>R01</td><td>Acesso ICC Norte → Saída Principal FT</td><td>217 m</td><td>💡 Sim</td></tr>
+  <tr><td>R02</td><td>Entrada Principal FT → Parada L2 Norte (Asa Norte)</td><td>482 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R03</td><td>Entrada Principal FT → Parada L2 Norte (Rodoviária)</td><td>684 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R04</td><td>Parada L2 Norte (Asa Norte) → Acesso ICC Norte</td><td>806 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R05</td><td>Parada L2 Norte (Rodoviária) → Acesso ICC Norte</td><td>1008 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R06</td><td>Acesso ICC Sul → Saída Principal FT</td><td>463 m</td><td>💡 Sim</td></tr>
+  <tr><td>R07</td><td>Acesso ICC Sul → Parada L2 Norte (Asa Norte)</td><td>1040 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R08</td><td>Acesso BSAS → Acesso ICC Sul</td><td>371 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R09</td><td>Acesso BSAN → Acesso ICC Norte</td><td>653 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R10</td><td>Entrada Principal FT → Saída Principal FT</td><td>108 m</td><td>💡 Sim</td></tr>
+  <tr><td>R11</td><td>Entrada Principal FT → Acesso ICC Norte</td><td>325 m</td><td>💡 Sim</td></tr>
+  <tr><td>R12</td><td>Entrada Principal FT → Acesso ICC Sul</td><td>571 m</td><td>💡 Sim</td></tr>
+  <tr><td>R13</td><td>Entrada Principal FT → Acesso BSAN</td><td>978 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R14</td><td>Entrada Principal FT → Acesso BSAS</td><td>945 m</td><td>💡 Sim</td></tr>
+  <tr><td>R15</td><td>Saída Principal FT → Acesso BSAN</td><td>870 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R16</td><td>Saída Principal FT → Acesso BSAS</td><td>836 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R17</td><td>Saída Principal FT → Parada L2 Norte (Asa Norte)</td><td>589 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R18</td><td>Saída Principal FT → Parada L2 Norte (Rodoviária)</td><td>791 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R19</td><td>Acesso ICC Norte → Acesso ICC Sul</td><td>314 m</td><td>💡 Sim</td></tr>
+  <tr><td>R20</td><td>Acesso ICC Norte → Acesso BSAS</td><td>634 m</td><td>💡 Sim</td></tr>
+  <tr><td>R21</td><td>Acesso ICC Sul → Acesso BSAN</td><td>932 m</td><td>💡 Sim</td></tr>
+  <tr><td>R22</td><td>Acesso ICC Sul → Parada L2 Norte (Rodoviária)</td><td>1255 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R23</td><td>Acesso BSAN → Acesso BSAS</td><td>1270 m</td><td>💡 Sim</td></tr>
+  <tr><td>R24</td><td>Acesso BSAN → Parada L2 Norte (Asa Norte)</td><td>1459 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R25</td><td>Acesso BSAN → Parada L2 Norte (Rodoviária)</td><td>1661 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R26</td><td>Acesso BSAS → Parada L2 Norte (Asa Norte)</td><td>1410 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R27</td><td>Acesso BSAS → Parada L2 Norte (Rodoviária)</td><td>1628 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R28</td><td>Parada L2 Norte (Asa Norte) → Parada L2 Norte (Rodoviária)</td><td>210 m</td><td>🌑 Não</td></tr>
+  <tr><td>R29</td><td>Entrada Principal CO → Acesso ICC Sul</td><td>1397 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R30</td><td>Entrada Principal BCE → Acesso ICC Norte</td><td>342 m</td><td>💡 Sim</td></tr>
+  <tr><td>R31</td><td>Entrada Principal CO → Entrada Principal FT</td><td>1967 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R32</td><td>Entrada Principal CO → Saída Principal FT</td><td>1859 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R33</td><td>Entrada Principal CO → Acesso ICC Norte</td><td>1667 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R34</td><td>Entrada Principal CO → Acesso BSAN</td><td>2282 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R35</td><td>Entrada Principal CO → Acesso BSAS</td><td>1250 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R36</td><td>Entrada Principal CO → Parada L2 Norte (Asa Norte)</td><td>2442 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R37</td><td>Entrada Principal CO → Parada L2 Norte (Rodoviária)</td><td>2652 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R38</td><td>Entrada Principal CO → Entrada Principal BCE</td><td>1249 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R39</td><td>Entrada Principal BCE → Entrada Principal FT</td><td>666 m</td><td>💡 Sim</td></tr>
+  <tr><td>R40</td><td>Entrada Principal BCE → Saída Principal FT</td><td>558 m</td><td>💡 Sim</td></tr>
+  <tr><td>R41</td><td>Entrada Principal BCE → Acesso ICC Sul</td><td>591 m</td><td>💡 Sim</td></tr>
+  <tr><td>R42</td><td>Entrada Principal BCE → Acesso BSAN</td><td>963 m</td><td>💡 Sim</td></tr>
+  <tr><td>R43</td><td>Entrada Principal BCE → Acesso BSAS</td><td>931 m</td><td>💡 Sim</td></tr>
+  <tr><td>R44</td><td>Entrada Principal BCE → Parada L2 Norte (Asa Norte)</td><td>1148 m</td><td>🌗 Em parte</td></tr>
+  <tr><td>R45</td><td>Entrada Principal BCE → Parada L2 Norte (Rodoviária)</td><td>1349 m</td><td>🌗 Em parte</td></tr>
+</table>
 
 <hr>
 
@@ -503,15 +484,13 @@
 <h2>👥 Equipe</h2>
 
 <table>
-  <tbody>
-    <tr><td>👤</td><td>Belphon Linardy Bahm Kiminu</td></tr>
-    <tr><td>👤</td><td>Bruno Nicholas Marques da Silva</td></tr>
-    <tr><td>👤</td><td>Caio Leal Vargas</td></tr>
-    <tr><td>👤</td><td>Felipe Akira Furrier Serikava</td></tr>
-    <tr><td>👤</td><td>Henrique Vasconcelos Ribeiro de Oliveira</td></tr>
-    <tr><td>👤</td><td>Pedro Abílio Cruzeiro Moreira</td></tr>
-    <tr><td>👤</td><td>Vitor Gabriel Carvalho Souza</td></tr>
-  </tbody>
+  <tr><td>👤</td><td>Belphon Linardy Bahm Kiminu</td></tr>
+  <tr><td>👤</td><td>Bruno Nicholas Marques da Silva</td></tr>
+  <tr><td>👤</td><td>Caio Leal Vargas</td></tr>
+  <tr><td>👤</td><td>Felipe Akira Furrier Serikava</td></tr>
+  <tr><td>👤</td><td>Henrique Vasconcelos Ribeiro de Oliveira</td></tr>
+  <tr><td>👤</td><td>Pedro Abílio Cruzeiro Moreira</td></tr>
+  <tr><td>👤</td><td>Vitor Gabriel Carvalho Souza</td></tr>
 </table>
 
 <p>🎓 <strong>Orientação:</strong> professor Edson Mintsu Hung</p>
